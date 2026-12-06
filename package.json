@@ -1,0 +1,16 @@
+{
+  "name": "adventofcode2026",
+  "version": "1.0.0",
+  "description": "![Advent of Code 2026](https://img.shields.io/badge/Advent%20of%20Code%202026-0%2F25-brightgreen)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}
