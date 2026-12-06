@@ -1,5 +1,5 @@
 "use strict";
-let utils = require("./utils");
+const utils = require("./utils");
 
 function solvePartOne(data) {
   data = data.trim().split("\n");

@@ -4,7 +4,8 @@ const os = require("os");
 
 require("dotenv").config();
 
-let onlyUnique = (value, index, self) => {
+// usage: array.filter(onlyUnique) e.g. [1,2,3,1].filter(onlyUniqye) gives [1,2,3]
+exports.onlyUnique = (value, index, self) => {
   return self.indexOf(value) === index;
 };
 
@@ -45,7 +46,8 @@ exports.solve = async (
     .replace(".js", "");
 
   let file = `data${pathSeperator}${day}${
-    useExample ? (day == 1 ? "-example" : "-example-" + day) : ""
+    useExample ? "-example" : ""
+    // useExample ? (day == 1 ? "-example" : "-example-" + day) : ""
   }.txt`;
   if (!fs.existsSync(file)) {
     if (useExample) {

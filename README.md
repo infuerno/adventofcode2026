@@ -1,12 +1,12 @@
 # Advent of Code 2026
 
-![Advent of Code 2026](https://img.shields.io/badge/Advent%20of%20Code%202026-1%2F25-brightgreen)
+![Advent of Code 2026](https://img.shields.io/badge/Advent%20of%20Code%202026-2%2F25-brightgreen)
 
 [https://adventofcode.com/2026](https://adventofcode.com/2026)
 
 ## Initial setup
 
-1. Set up repo, `npm init -y`, `npm i dotenv`
+1. Set up repo with files from previous year, `npm init -y`, `npm i dotenv`
 2. Copy `.env.example` to `.env` and populate vars
 
 ## Solve daily
