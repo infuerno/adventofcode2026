@@ -1,6 +1,6 @@
 # Advent of Code 2026
 
-![Advent of Code 2026](https://img.shields.io/badge/Advent%20of%20Code%202026-2%2F25-brightgreen)
+![Advent of Code 2026](https://img.shields.io/badge/Advent%20of%20Code%202026-3%2F25-brightgreen)
 
 [https://adventofcode.com/2026](https://adventofcode.com/2026)
 
